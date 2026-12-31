@@ -1,6 +1,6 @@
 name: secure_clipboard_kit
 description: "Copy sensitive text in Flutter with automatic clipboard clearing after a timeout, only if the clipboard still holds your value."
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/romaan-khan/secure_clipboard_kit
 repository: https://github.com/romaan-khan/secure_clipboard_kit
 issue_tracker: https://github.com/romaan-khan/secure_clipboard_kit/issues
@@ -9,6 +9,7 @@ environment:
   flutter: '>=3.10.0'
 topics:
   - security
+  - clipboard
   - utilities
 dependencies:
   flutter:
